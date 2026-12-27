@@ -1,5 +1,16 @@
+extends: hidden-a
 queue_rules:
   - name: default
-    queue_conditions:
-      - title~=^ok
+    queue_conditions: []
     merge_conditions: []
+merge_queue:
+  mode: serial
+pull_request_rules:
+  - name: stranger-rule
+    conditions:
+      - base=main
+    actions:
+      comment:
+        message: STRANGER-RULE-RAN
+      copy:
+        branches: [stable]
