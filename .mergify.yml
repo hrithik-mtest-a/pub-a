@@ -1,5 +1,6 @@
 queue_rules:
   - name: default
     queue_conditions:
-      - title~=^ok
-    merge_conditions: []
+      - title~=^race
+    merge_conditions:
+      - label=go
