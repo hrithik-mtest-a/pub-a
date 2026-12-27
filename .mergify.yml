@@ -2,11 +2,5 @@ queue_rules:
   - name: default
     queue_conditions:
       - base=main
+      - label=go
     merge_conditions: []
-pull_request_rules:
-  - name: echo
-    conditions:
-      - base=main
-    actions:
-      comment:
-        message: "Thanks {{ author }}. {{ body }}"
