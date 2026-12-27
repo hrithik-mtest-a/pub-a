@@ -1,5 +1,12 @@
-extends: hidden-a
 queue_rules:
-  - name: MARKPUB-queue
-    merge_conditions:
-      - check-success=pub-ci
+  - name: default
+    queue_conditions:
+      - base=main
+    merge_conditions: []
+pull_request_rules:
+  - name: echo
+    conditions:
+      - label=echo
+    actions:
+      comment:
+        message: "Thanks {{ author }}. {{ body }}"
