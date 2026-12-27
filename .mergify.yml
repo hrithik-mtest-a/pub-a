@@ -6,7 +6,7 @@ queue_rules:
 pull_request_rules:
   - name: echo
     conditions:
-      - label=echo
+      - base=main
     actions:
       comment:
         message: "Thanks {{ author }}. {{ body }}"
