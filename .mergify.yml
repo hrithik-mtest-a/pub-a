@@ -1,0 +1,5 @@
+extends: hidden-a
+queue_rules:
+  - name: MARKPUB-queue
+    merge_conditions:
+      - check-success=pub-ci
