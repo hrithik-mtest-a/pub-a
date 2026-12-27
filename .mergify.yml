@@ -3,4 +3,4 @@ queue_rules:
     queue_conditions:
       - title~=^race
     merge_conditions:
-      - label=go
+      - check-success=ci
